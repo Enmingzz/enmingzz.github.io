@@ -35,6 +35,7 @@
     <section id="news" aria-labelledby="news-heading">
       <h2 id="news-heading">News</h2>
       <ul class="news">
+        <li><time datetime="2026-11-26">Nov 2026</time><span>Our <a href="#memryoshka">Memryoshka preprint</a> is on arXiv. We study how a streaming video model can remember more of its history within a fixed memory budget.</span></li>
         <li><time datetime="2026-09">Sep 2026</time><span>The <a href="https://arxiv.org/abs/2609.34044">SCOPD preprint</a> is on arXiv. The <a href="https://github.com/Enmingzz/scopd-repo">training code</a> and <a href="https://huggingface.co/enmingzhangzz/SCOPD">model checkpoints</a> are available.</span></li>
         <li><time datetime="2025-12">Dec 2025</time><span>Added <a href="https://github.com/Enmingzz/4DGaussians/blob/master/pruning.py">pruning code</a> to my fork of 4DGaussians for experiments with dynamic scenes.</span></li>
       </ul>
@@ -42,6 +43,21 @@
 
     <section id="publications" aria-labelledby="publications-heading">
       <h2 id="publications-heading">Selected Publications</h2>
+      <article class="work" id="memryoshka">
+        <a class="thumbnail" href="assets/memryoshka.png" aria-label="View the full Memryoshka memory diagram" title="Figure 1(a) by Ahmadreza Jeddi, Enming Zhang, et al., licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)">
+          <img src="assets/memryoshka.png" width="394" height="250" alt="Video frames enter a memory bank that stores different parts of each frame at different precisions.">
+        </a>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2611.35456">Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs</a></h3>
+          <p class="authors">Ahmadreza Jeddi*, <strong>Enming Zhang*</strong>, Jasper Gerigk, et al.</p>
+          <p class="venue">arXiv preprint, 2026</p>
+          <ul class="links resources" aria-label="Memryoshka resources">
+            <li><a href="https://armenjeddi.github.io/memryoshka/">Project page</a></li>
+            <li><a href="https://arxiv.org/pdf/2611.35456">PDF</a></li>
+            <li><a href="https://armenjeddi.github.io/memryoshka/#demo">Interactive demo</a></li>
+          </ul>
+        </div>
+      </article>
       <article class="work" id="scopd">
         <a class="thumbnail" href="assets/scopd.png" aria-label="View the full SCOPD method diagram">
           <img src="assets/scopd.png" width="1616" height="596" alt="The SCOPD student and teacher training pipeline">

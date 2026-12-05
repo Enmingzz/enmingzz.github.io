@@ -18,6 +18,7 @@ GitHub 私有仓库 `Enmingzz/enmingzz.github.io` 保存源码，公开网页由
 ## 资料与配图
 
 - 昵称和头像来自该账号的公开资料。[GitHub 个人页](https://github.com/Enmingzz)
+- Memryoshka 的作者、共同贡献和发布日期见预印本。配图采用 Ahmadreza Jeddi、Enming Zhang 等人论文中的图 1(a)。[论文](https://arxiv.org/abs/2611.35456) · [原图](https://arxiv.org/html/2611.35456v1/Figure1a_teaser_v29.png) · [CC BY 4.0 许可](https://creativecommons.org/licenses/by/4.0/)
 - SCOPD 的作者顺序、共同贡献及预印本日期见论文，方法图来自公开项目页。[论文](https://arxiv.org/abs/2609.34044) · [方法图](https://github.com/Enmingzz/scopd/blob/main/assets/figures/scopd-pipeline.png)
 - 机器人项目的配图是不同重规划间隔下的成对模拟轨迹。[原始对照图](https://github.com/Enmingzz/vla/blob/main/results/p50/diagnostics/paired_rollout_frames.png)
 - 4D Gaussian 项目的配图是仓库中 notebook 输出的 16 个特征通道。[原始 notebook](https://github.com/Enmingzz/4DGaussians/blob/master/weight_visualization.ipynb)
