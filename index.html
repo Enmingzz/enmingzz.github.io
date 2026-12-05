@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research and open-source projects by Enmingzz on efficient vision-language models, robot learning, and dynamic scene representations.">
+  <title>Enmingzz</title>
+  <link rel="icon" type="image/png" href="assets/github-avatar.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#research">Skip to research</a>
+  <main>
+    <header class="profile">
+      <h1>Enmingzz</h1>
+      <div class="bio">
+        <p>I work on efficient vision-language models and robot learning. My research explores how much visual information a model needs to answer a question or guide a robot’s next move.</p>
+        <p>In <a href="#scopd">SCOPD</a>, we use a teacher that sees every image token to train a student that sees only a fraction of them. I also work on pruning 4D Gaussian representations of moving scenes.</p>
+      </div>
+      <nav aria-label="Profile links" class="profile-links">
+        <ul class="links">
+          <li><a href="https://github.com/Enmingzz">GitHub</a></li>
+          <li><a href="https://huggingface.co/enmingzhangzz">Hugging Face</a></li>
+          <li><a href="#publications">Publications</a></li>
+        </ul>
+      </nav>
+      <img class="portrait" src="assets/github-avatar.png" width="420" height="420" alt="Enmingzz’s GitHub avatar">
+    </header>
+
+    <section id="research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Research Interests</h2>
+      <p>When a vision-language model gives a wrong answer after its image tokens are pruned, did it lose the relevant detail, or did it fail to use a detail it still had? I use self-distillation to study this distinction. In robotics, I study how many actions a robot can take before it needs to look at the scene and plan again.</p>
+    </section>
+
+    <section id="news" aria-labelledby="news-heading">
+      <h2 id="news-heading">News</h2>
+      <ul class="news">
+        <li><time datetime="2026-09">Sep 2026</time><span>The <a href="https://arxiv.org/abs/2609.34044">SCOPD preprint</a> is on arXiv. The <a href="https://github.com/Enmingzz/scopd-repo">training code</a> and <a href="https://huggingface.co/enmingzhangzz/SCOPD">model checkpoints</a> are available.</span></li>
+        <li><time datetime="2025-12">Dec 2025</time><span>Added <a href="https://github.com/Enmingzz/4DGaussians/blob/master/pruning.py">pruning code</a> to my fork of 4DGaussians for experiments with dynamic scenes.</span></li>
+      </ul>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-heading">
+      <h2 id="publications-heading">Selected Publications</h2>
+      <article class="work" id="scopd">
+        <a class="thumbnail" href="assets/scopd.png" aria-label="View the full SCOPD method diagram">
+          <img src="assets/scopd.png" width="1616" height="596" alt="The SCOPD student and teacher training pipeline">
+        </a>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2609.34044">SCOPD: Sparse-Context On-Policy Self-Distillation for Efficient Vision-Language Models</a></h3>
+          <p class="authors">Ahmadreza Jeddi*, <strong>Enming Zhang*</strong>, Jasper Gerigk, et al.</p>
+          <p class="venue">arXiv preprint, 2026</p>
+          <ul class="links resources" aria-label="SCOPD resources">
+            <li><a href="https://enmingzz.github.io/scopd/">Project page</a></li>
+            <li><a href="https://arxiv.org/pdf/2609.34044">PDF</a></li>
+            <li><a href="https://github.com/Enmingzz/scopd-repo">Code</a></li>
+            <li><a href="https://huggingface.co/enmingzhangzz/SCOPD">Models</a></li>
+          </ul>
+        </div>
+      </article>
+      <p class="contribution">* Equal contribution.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <article class="work">
+        <a class="thumbnail" href="assets/replanning.png" aria-label="View the full robot rollout comparison">
+          <img src="assets/replanning.png" width="1820" height="700" loading="lazy" alt="Paired robot rollouts in the LIBERO simulator at two replanning intervals">
+        </a>
+        <div>
+          <h3><a href="https://github.com/Enmingzz/vla">Replanning Frequency in Robot Policies</a></h3>
+          <p>Paired rollouts in LIBERO test how often a π0.5 robot policy needs a fresh observation. The experiments track task success and the number of policy calls per episode.</p>
+          <ul class="links resources" aria-label="Robot policy project resources">
+            <li><a href="https://github.com/Enmingzz/vla">Code</a></li>
+            <li><a href="https://github.com/Enmingzz/vla/blob/main/FINDINGS.md">Experimental results</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="work">
+        <a class="thumbnail" href="assets/gaussian-grid.png" aria-label="View the full deformation-grid visualization">
+          <img src="assets/gaussian-grid.png" width="1220" height="1220" loading="lazy" alt="Sixteen learned feature channels from the Gaussian deformation grid">
+        </a>
+        <div>
+          <h3><a href="https://github.com/Enmingzz/4DGaussians">Pruning 4D Gaussian Splatting Models</a></h3>
+          <p>This fork adds pruning and rendering tools for dynamic scenes. A companion notebook visualizes the learned grids that encode how a scene deforms over time.</p>
+          <ul class="links resources" aria-label="Gaussian splatting project resources">
+            <li><a href="https://github.com/Enmingzz/4DGaussians">Code</a></li>
+            <li><a href="https://github.com/Enmingzz/4DGaussians/blob/master/weight_visualization.ipynb">Notebook</a></li>
+            <li><a href="https://github.com/hustvl/4DGaussians">Original project</a></li>
+          </ul>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer>
+    Layout inspired by <a href="https://www.cs.toronto.edu/~rajabi/">Javad Rajabi</a> and <a href="https://jonbarron.info/">Jon Barron</a>.
+  </footer>
+</body>
+</html>
