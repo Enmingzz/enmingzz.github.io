@@ -1,6 +1,6 @@
 # Enmingzz 的个人主页
 
-英文静态学术主页。双击 `index.html` 即可预览，正文、字体和配图都保存在仓库内。
+英文静态学术主页。双击 `index.html` 即可在本地预览。[访问公开主页](https://enmingzz.shinybrioche4.chatgpt.site/)
 
 ## 修改内容
 
@@ -9,9 +9,11 @@
 - 添加论文时，在 `publications` 区域复制一条 `<article>`，更新条目 ID、作者、发表信息和链接。需要简历时，将 PDF 放入 `assets/`，并在 `profile-links` 列表添加链接。
 - `style.css` 控制字体、间距及手机布局。
 
-## 发布到 GitHub Pages
+## 发布和更新
 
-源码保存在私有仓库 `Enmingzz/enmingzz.github.io`。个人账号通过私有仓库发布 GitHub Pages 需要支持该功能的套餐。在 **Settings → Pages → Build and deployment** 选择 **Deploy from a branch**，发布源选 **main** 和 **/(root)**。后续对 `main` 的提交会自动更新网页。[GitHub Pages 官方指南](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+GitHub 私有仓库 `Enmingzz/enmingzz.github.io` 保存源码，公开网页由 ChatGPT Sites 托管。
+
+更新时，将修改提交到 GitHub 的 `main` 分支，再向现有的 Sites 项目 `appgprj_6b145e4ea6888191a04dab4b50b19307` 发布一个新版本。该站点的静态发布目录为 `dist/`，包含 `index.html`、`style.css` 和 `assets/`。两步完成后，原网址即可看到更新。
 
 ## 资料与配图
 
