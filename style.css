@@ -51,28 +51,13 @@ p + p { margin-top: 0.7rem; }
 }
 .skip-link:focus { transform: none; }
 
-.profile {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(10rem, 32%);
-  grid-template-areas: "name portrait" "bio portrait" "links portrait";
-  align-items: center;
-  column-gap: 2.25rem;
-  row-gap: 0.8rem;
-}
-
 h1 {
-  grid-area: name;
-  font-size: 2rem;
+  margin-bottom: 0.85rem;
+  font-size: 2.25rem;
   line-height: 1.15;
-  text-align: center;
 }
-.bio { grid-area: bio; }
-.portrait {
-  grid-area: portrait;
-  width: min(100%, 13rem);
-  justify-self: center;
-}
-.profile-links { grid-area: links; }
+.bio { max-width: 47rem; }
+.profile-links { margin-top: 0.85rem; }
 .links {
   padding: 0;
   list-style: none;
@@ -86,7 +71,6 @@ h1 {
   color: #767b82;
   margin: 0 0.45em;
 }
-.profile-links .links { justify-content: center; }
 
 main > section { margin-top: 2rem; }
 h2 { color: #17191c; font-size: 1.4rem; line-height: 1.25; margin-bottom: 0.65rem; }
@@ -135,12 +119,6 @@ footer {
 
 @media (max-width: 40rem) {
   body { padding: 1.5rem 1.15rem; }
-  .profile {
-    grid-template-columns: 1fr;
-    grid-template-areas: "name" "portrait" "bio" "links";
-    gap: 0.9rem;
-  }
-  .portrait { width: 8rem; }
   .work { grid-template-columns: 29% minmax(0, 1fr); gap: 0.9rem; }
 }
 

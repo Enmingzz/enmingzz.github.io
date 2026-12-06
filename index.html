@@ -3,19 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Research and open-source projects by Enmingzz on efficient vision-language models, robot learning, and dynamic scene representations.">
-  <title>Enmingzz</title>
-  <link rel="icon" type="image/png" href="assets/github-avatar.png">
+  <meta name="description" content="Enming Zhang is an applied mathematics and computer science undergraduate at the University of Toronto studying efficient vision-language models and long-term video memory.">
+  <meta property="og:title" content="Enming Zhang">
+  <meta property="og:description" content="Applied mathematics and computer science at the University of Toronto. Research on efficient vision-language models and long-term video memory.">
+  <meta property="og:url" content="https://enmingzz.github.io/">
+  <meta property="og:type" content="profile">
+  <title>Enming Zhang</title>
+  <link rel="canonical" href="https://enmingzz.github.io/">
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/initials.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip-link" href="#research">Skip to research</a>
   <main>
-    <header class="profile">
-      <h1>Enmingzz</h1>
+    <header>
+      <h1>Enming Zhang</h1>
       <div class="bio">
-        <p>I work on efficient vision-language models and robot learning. My research explores how much visual information a model needs to answer a question or guide a robot’s next move.</p>
-        <p>In <a href="#scopd">SCOPD</a>, we use a teacher that sees every image token to train a student that sees only a fraction of them. I also work on pruning 4D Gaussian representations of moving scenes.</p>
+        <p>I’m an undergraduate studying applied mathematics and computer science at the <a href="https://www.utoronto.ca/">University of Toronto</a>. I expect to complete my Honours BSc in May 2027. At U of T and the <a href="https://vectorinstitute.ai/">Vector Institute</a>, I work with <a href="https://www.cs.toronto.edu/~taati/">Babak Taati</a> and <a href="https://csprofkgd.github.io/">Konstantinos G. Derpanis</a> on efficient vision-language models.</p>
+        <p>I became interested in visual memory while working on <a href="#scopd">SCOPD</a>. We found that a model could answer a question incorrectly on one attempt and correctly on another, even though it saw exactly the same image tokens. That led me to wonder what a model should remember from a video before it knows the question. In <a href="#memryoshka">Memryoshka</a>, I helped build a memory that keeps a longer video history by varying how much detail it stores from each frame.</p>
       </div>
       <nav aria-label="Profile links" class="profile-links">
         <ul class="links">
@@ -24,12 +29,11 @@
           <li><a href="#publications">Publications</a></li>
         </ul>
       </nav>
-      <img class="portrait" src="assets/github-avatar.png" width="420" height="420" alt="Enmingzz’s GitHub avatar">
     </header>
 
     <section id="research" aria-labelledby="research-heading">
       <h2 id="research-heading">Research Interests</h2>
-      <p>When a vision-language model gives a wrong answer after its image tokens are pruned, did it lose the relevant detail, or did it fail to use a detail it still had? I use self-distillation to study this distinction. In robotics, I study how many actions a robot can take before it needs to look at the scene and plan again.</p>
+      <p>I’m interested in how a model can piece together evidence from different moments in a long video. One frame can show that a drawer is open. To tell whether it opened during the video, the model also needs an earlier view. I’d like to study retrieval methods that use the first observation they find to decide which one to look for next, under a fixed budget for memory and computation.</p>
     </section>
 
     <section id="news" aria-labelledby="news-heading">
@@ -98,7 +102,7 @@
         </a>
         <div>
           <h3><a href="https://github.com/Enmingzz/4DGaussians">Pruning 4D Gaussian Splatting Models</a></h3>
-          <p>This fork adds pruning and rendering tools for dynamic scenes. A companion notebook visualizes the learned grids that encode how a scene deforms over time.</p>
+          <p>Working with Shayan Shekarforoush, I developed a pruning method that accounts for motion in a scene. I compared how much detail different methods preserved as I reduced the size of the Gaussian representation.</p>
           <ul class="links resources" aria-label="Gaussian splatting project resources">
             <li><a href="https://github.com/Enmingzz/4DGaussians">Code</a></li>
             <li><a href="https://github.com/Enmingzz/4DGaussians/blob/master/weight_visualization.ipynb">Notebook</a></li>
